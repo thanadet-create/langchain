@@ -1,0 +1,19 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@langchain/core": "^1.1.47",
+    "@langchain/mcp-adapters": "^1.1.3",
+    "@langchain/openai": "^1.4.6",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "langchain": "^1.4.1",
+    "zod": "3"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch run index.ts",
+    "mcp": "bun run mcp-server/index.ts"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.14"
+  }
+}
